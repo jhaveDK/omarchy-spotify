@@ -1,0 +1,13 @@
+{
+  "nothingPlaying": "Nothing playing",
+  "tooltip.launch": "Open Spotify",
+  "tooltip.idle": "Spotify",
+  "notInstalled": "Spotify isn't installed.",
+  "play": "Play",
+  "pause": "Pause",
+  "previous": "Previous",
+  "next": "Next",
+  "shuffle": "Shuffle",
+  "repeat": "Repeat",
+  "open": "Open Spotify"
+}

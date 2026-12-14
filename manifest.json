@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.jhavedk.spotify",
+  "name": "Spotify",
+  "version": "1.0.0",
+  "author": "jhaveDK",
+  "license": "MIT",
+  "description": "Spotify now-playing in the Omarchy bar, with playback controls, progress and album art. Works with the native client, spotifyd, spotify_player, ncspot and the Spotify web app.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Spotify",
+    "description": "What's playing on Spotify, with play/pause, skip, seek and album art.",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "centerEnd",
+    "defaults": {
+      "maxLabelWidth": 180,
+      "showArtist": true,
+      "showWhenClosed": true,
+      "launchCommand": ""
+    },
+    "schema": [
+      { "key": "maxLabelWidth", "type": "integer", "label": "Maximum label width", "min": 40, "max": 600, "step": 10, "defaultValue": 180, "description": "Longer titles scroll while playing." },
+      { "key": "showArtist", "type": "boolean", "label": "Show artist", "defaultValue": true },
+      { "key": "showWhenClosed", "type": "boolean", "label": "Show when Spotify is closed", "defaultValue": true, "description": "Keep a Spotify icon in the bar that opens Spotify." },
+      { "key": "launchCommand", "type": "string", "label": "Launch command", "defaultValue": "", "description": "Optional. Command that starts Spotify; empty uses the Spotify desktop entry." }
+    ]
+  }
+}

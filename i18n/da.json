@@ -1,0 +1,13 @@
+{
+  "nothingPlaying": "Intet afspilles",
+  "tooltip.launch": "Åbn Spotify",
+  "tooltip.idle": "Spotify",
+  "notInstalled": "Spotify er ikke installeret.",
+  "play": "Afspil",
+  "pause": "Pause",
+  "previous": "Forrige",
+  "next": "Næste",
+  "shuffle": "Bland",
+  "repeat": "Gentag",
+  "open": "Åbn Spotify"
+}
